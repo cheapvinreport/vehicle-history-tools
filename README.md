@@ -21,6 +21,7 @@ Many used vehicles have hidden problems that do not always appear in standard re
 - Website: https://cheapvinreport.com
 - Quora: https://www.quora.com/profile/VIN-History-Expert
 - Medium: https://medium.com/@vindatainsights
+- Blog: https://blog.alexmorgan.online/
 
 ## Topics
 
